@@ -1,6 +1,8 @@
 title: BOOKWriting — ACO Book Writing Club
 description: News & Blog from TJ Morris Publishing, a division of American Communications Online (ACO)
 author: Theresa Janette Morris (TJ Morris)
+baseurl: /BOOKWriting
+url: https://cosmosambassador.github.io
 theme: minima
 permalink: /news/:year/:month/:day/:title/
 exclude:
